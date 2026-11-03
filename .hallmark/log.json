@@ -1,0 +1,35 @@
+[
+ {
+  "shape": "o relógio e as voltas dele",
+  "theme": "custom",
+  "axes": "light/high-contrast-serif/chromatic-pink",
+  "hero": "anos em algarismo enorme com o relógio ao lado do título",
+  "nav": "marca e duas páginas",
+  "footer": "dedicatória e link",
+  "imagery": "fotos do casal na galeria",
+  "photos": [],
+  "entry": "index.html",
+  "fingerprint": "hero-relogio/totais-hairline/cards-12col/marcos-faixa/timeline/numeros/motivos-faixa-forte/envelope",
+  "sections": [
+   "hero",
+   "totais",
+   "daria",
+   "marcos",
+   "historia",
+   "numeros",
+   "motivos",
+   "carta",
+   "rodape"
+  ],
+  "signature": "cronômetro ao vivo com anos por aniversário",
+  "waived": [
+   "79",
+   "44c",
+   "83",
+   "80"
+  ],
+  "prompt": "site de 5 anos de namoro para Angela Beatriz",
+  "date": "2026-11-03",
+  "mode": "build"
+ }
+]

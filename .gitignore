@@ -1,0 +1,5 @@
+node_modules
+dist
+.vercel
+.hallmark/shots
+.hallmark/preflight.json

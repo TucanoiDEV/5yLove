@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nossas fotos, Angela Beatriz e Rodrigo Henrique</title>
+  <meta name="description" content="As fotos de Angela Beatriz e Rodrigo Henrique, da mais recente para a mais antiga.">
+  <meta name="theme-color" content="#fbf3f4">
+  <link rel="icon" href="/coracao.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Figtree:wght@400;600&family=Gloock&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="./src/styles/site.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="container topo-linha">
+      <a class="marca" href="/" aria-label="Início"><span data-nome-ela-marca>Angela<span class="marca-resto"> Beatriz</span></span> &amp; <span data-nome-ele-marca>Rodrigo<span class="marca-resto"> Henrique</span></span></a>
+      <nav class="topo-nav" aria-label="Páginas">
+        <a href="/">Nós</a>
+        <a href="/galeria.html" aria-current="page">Galeria</a>
+      </nav>
+      <button class="botao-musica" type="button" data-musica hidden aria-pressed="false" aria-label="Tocar a música"></button>
+    </div>
+  </header>
+
+  <main id="conteudo" class="galeria-pagina">
+    <div class="container">
+      <div class="galeria-cabeca">
+        <h1 class="galeria-titulo">Nossas fotos</h1>
+        <p class="galeria-contagem" data-contagem></p>
+      </div>
+
+      <div class="mosaico" data-mosaico></div>
+
+      <div class="galeria-vazia" data-vazia hidden>
+        <p class="galeria-vazia-titulo">As fotos ainda estão a caminho.</p>
+        <p class="galeria-vazia-texto">Logo esta página se enche com os nossos dias, do mais recente para o mais antigo.</p>
+        <a class="botao" href="/">Voltar para o nosso tempo</a>
+      </div>
+    </div>
+  </main>
+
+  <dialog class="lightbox" data-lightbox aria-label="Foto em tela cheia">
+    <div class="lightbox-palco" data-palco></div>
+    <div class="lightbox-info">
+      <p class="lightbox-legenda" data-lb-legenda></p>
+      <p class="lightbox-meta"><time data-lb-data></time> <span data-lb-pos></span></p>
+    </div>
+    <button class="lightbox-botao lightbox-fechar" type="button" data-lb-fechar aria-label="Fechar"></button>
+    <button class="lightbox-botao lightbox-anterior" type="button" data-lb-anterior aria-label="Foto anterior"></button>
+    <button class="lightbox-botao lightbox-proxima" type="button" data-lb-proxima aria-label="Próxima foto"></button>
+  </dialog>
+
+  <footer class="rodape">
+    <div class="container rodape-linha">
+      <p class="rodape-marca">Feito por <span data-nome-ele>Rodrigo Henrique</span> para <span data-nome-ela>Angela Beatriz</span>.</p>
+      <a class="rodape-link" href="/">Ver o nosso tempo</a>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/galeria.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nós dois, desde 27/11/2021</title>
+  <meta name="description" content="O tempo de Angela Beatriz e Rodrigo Henrique juntos, contado segundo a segundo desde 27 de novembro de 2021.">
+  <meta name="theme-color" content="#fbf3f4">
+  <link rel="icon" href="/coracao.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Figtree:wght@400;600&family=Gloock&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="./src/styles/site.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="container topo-linha">
+      <a class="marca" href="/" aria-label="Início"><span data-nome-ela-marca>Angela<span class="marca-resto"> Beatriz</span></span> &amp; <span data-nome-ele-marca>Rodrigo<span class="marca-resto"> Henrique</span></span></a>
+      <nav class="topo-nav" aria-label="Páginas">
+        <a href="/" aria-current="page">Nós</a>
+        <a href="/galeria.html">Galeria</a>
+      </nav>
+      <button class="botao-musica" type="button" data-musica hidden aria-pressed="false" aria-label="Tocar a música"></button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="agora" aria-labelledby="titulo-hero">
+      <div class="container hero-grade">
+        <h1 id="titulo-hero" class="hero-titulo" data-titulo-hero><span data-nome-ela>Angela Beatriz</span>, este é o nosso tempo</h1>
+
+        <div class="relogio" aria-live="off">
+          <p class="relogio-anos"><span class="num" data-anos>4</span> <span data-anos-rotulo>anos</span></p>
+          <dl class="relogio-resto">
+            <div><dt>dias</dt><dd class="num" data-dias>0</dd></div>
+            <div><dt>horas</dt><dd class="num" data-horas>00</dd></div>
+            <div><dt>min</dt><dd class="num" data-minutos>00</dd></div>
+            <div><dt>seg</dt><dd class="num" data-segundos>00</dd></div>
+          </dl>
+        </div>
+
+        <p class="hero-desde" data-desde>Juntos desde 27/11/2021 às 13:44, em Teresina.</p>
+        <p class="hero-falta" data-falta></p>
+
+        <div class="hero-acoes">
+          <button class="botao-texto" type="button" data-comemorar hidden>Mais corações</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao totais" aria-labelledby="titulo-totais">
+      <div class="container">
+        <h2 id="titulo-totais" class="secao-titulo revelar">Tudo isso, somado</h2>
+        <dl class="totais-lista revelar">
+          <div><dt>dias juntos</dt><dd class="num" data-total="dias">0</dd></div>
+          <div><dt>horas</dt><dd class="num" data-total="horas">0</dd></div>
+          <div><dt>minutos</dt><dd class="num" data-total="minutos">0</dd></div>
+          <div><dt>segundos, e contando</dt><dd class="num" data-total="segundos">0</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="secao daria" aria-labelledby="titulo-daria">
+      <div class="container">
+        <h2 id="titulo-daria" class="secao-titulo revelar">Esse tempo todo daria para…</h2>
+        <ul class="daria-lista" data-equivalencias></ul>
+      </div>
+    </section>
+
+    <section class="secao marcos" aria-labelledby="titulo-marcos">
+      <div class="container marcos-grade">
+        <h2 id="titulo-marcos" class="secao-titulo revelar">Os dias que viraram marco</h2>
+        <ol class="marcos-lista revelar" data-marcos></ol>
+      </div>
+    </section>
+
+    <section class="secao historia" aria-labelledby="titulo-historia">
+      <div class="container">
+        <h2 id="titulo-historia" class="secao-titulo revelar">Os momentos da nossa história</h2>
+        <ol class="historia-lista" data-linha-do-tempo></ol>
+      </div>
+    </section>
+
+    <section class="secao numeros" aria-labelledby="titulo-numeros">
+      <div class="container">
+        <h2 id="titulo-numeros" class="secao-titulo revelar">Nossos números</h2>
+        <dl class="numeros-lista revelar" data-numeros></dl>
+      </div>
+    </section>
+
+    <section class="secao motivos" aria-labelledby="titulo-motivos">
+      <div class="container motivos-caixa">
+        <h2 id="titulo-motivos" class="secao-titulo">Eu te amo porque…</h2>
+        <div class="roleta" data-roleta></div>
+        <div class="motivo-area" aria-live="polite">
+          <p class="motivo-numero" data-motivo-numero></p>
+          <p class="motivo" data-motivo>Gire a roleta e descubra um dos motivos.</p>
+        </div>
+        <button class="botao" type="button" data-sortear>Girar a roleta</button>
+      </div>
+    </section>
+
+    <section class="secao carta-secao" id="carta" aria-labelledby="titulo-carta">
+      <div class="container carta-grade">
+        <h2 id="titulo-carta" class="secao-titulo">Uma carta pelos nossos 5 anos</h2>
+
+        <div class="envelope" data-envelope>
+          <div class="envelope-corpo" aria-hidden="true"></div>
+          <div class="envelope-aba" aria-hidden="true"></div>
+          <button class="envelope-selo" type="button" data-abrir-carta aria-label="Abrir a carta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5-8-11.2A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.8C20 16 12 21 12 21Z"/></svg>
+          </button>
+          <p class="envelope-dica">Toque no coração para abrir.</p>
+        </div>
+
+        <article class="carta" data-carta>
+          <p class="carta-saudacao" data-carta-saudacao></p>
+          <div class="carta-texto" data-carta-texto></div>
+          <p class="carta-assinatura" data-carta-assinatura></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-linha">
+      <p class="rodape-marca">Feito por <span data-nome-ele>Rodrigo Henrique</span> para <span data-nome-ela>Angela Beatriz</span>.</p>
+      <a class="rodape-link" href="/galeria.html">Ver nossas fotos</a>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/nos.js"></script>
+</body>
+</html>

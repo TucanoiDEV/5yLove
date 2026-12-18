@@ -35,6 +35,8 @@ function datasDasFotos() {
 }
 
 export default defineConfig({
+  // No GitHub Pages o site fica em /5yLove/; localmente e na Vercel, na raiz.
+  base: process.env.BASE_PATH || '/',
   plugins: [imagetools(), datasDasFotos()],
   build: {
     rollupOptions: {

@@ -10,7 +10,7 @@ export const config = {
 
   // Música de fundo opcional: coloque o arquivo em public/ (ex.: public/musica.mp3).
   // Se o arquivo não existir, o botão de play some sozinho.
-  musica: { arquivo: '/musica.mp3', titulo: null },
+  musica: { arquivo: 'musica.mp3', titulo: null },
 
   // "Esse tempo todo daria para...": cada item divide o tempo juntos pela duração.
   // icone: lol, filme, musica, serie, coracao, respiracao, terra, lua, sol, estrela

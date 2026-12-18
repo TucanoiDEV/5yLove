@@ -30,6 +30,6 @@ export const fotos = Object.entries(grandes)
       data: extra.data || datasExif[nome] || dataDoNome(nome),
     };
   })
-  .sort((a, b) => (b.data || '').localeCompare(a.data || '') || b.nome.localeCompare(a.nome));
+  .sort((a, b) => (a.data || '').localeCompare(b.data || '') || a.nome.localeCompare(b.nome));
 
 export const fotoPorNome = (nome) => fotos.find((f) => f.nome === nome);

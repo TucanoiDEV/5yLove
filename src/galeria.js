@@ -10,7 +10,7 @@ const descricao = (f) => f.legenda || (f.data ? `Foto de ${dataPorExtenso(f.data
 
 const mosaico = $('[data-mosaico]');
 $('[data-contagem]').textContent = fotos.length
-  ? `${fmt(fotos.length)} ${fotos.length === 1 ? 'foto' : 'fotos'}, da mais recente para a mais antiga.`
+  ? `${fmt(fotos.length)} ${fotos.length === 1 ? 'foto' : 'fotos'}, da mais antiga para a mais recente.`
   : '';
 $('[data-vazia]').hidden = fotos.length > 0;
 

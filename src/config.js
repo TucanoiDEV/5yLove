@@ -65,11 +65,13 @@ export const config = {
 
   // A carta de 5 anos. Cada string é um parágrafo.
   carta: {
-    saudacao: 'Angela Beatriz,',
+    saudacao: 'Meu amor,',
     paragrafos: [
-      'Escreva aqui a carta. Cada item desta lista vira um parágrafo.',
+      'Eu sei que os nossos últimos dias foram muito difíceis. A gente ouviu muita coisa que não queria.',
+      'Mas eu queria dizer que eu te amo muito. E que você é a mulher da minha vida. Eu nunca vou amar ninguém mais do que eu amo você.',
+      'Eu quero passar o resto da nossa vida juntos.',
     ],
-    assinatura: 'Rodrigo Henrique',
+    assinatura: 'Do seu amor, Tucano',
   },
 
   // Galeria: as fotos ficam em src/fotos. A data vem daqui, da própria foto (EXIF)
